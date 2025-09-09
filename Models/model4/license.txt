@@ -1,0 +1,11 @@
+Model Information:
+* title:	Parachute Simple
+* source:	https://sketchfab.com/3d-models/parachute-simple-030a235d6f314a86bebc33f322c0e71c
+* author:	sxnneh (https://sketchfab.com/Sxnneh)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Parachute Simple" (https://sketchfab.com/3d-models/parachute-simple-030a235d6f314a86bebc33f322c0e71c) by sxnneh (https://sketchfab.com/Sxnneh) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
